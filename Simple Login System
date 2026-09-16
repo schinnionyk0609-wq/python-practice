@@ -1,0 +1,10 @@
+correct_username='admin'
+correct_password='1234'
+while True:
+    username=input("enter the user name:")
+    password=input("enter the password:")
+    if correct_username==username and correct_password==password:
+       print("Login Successfully")
+       break
+    else:
+       print("Invalid username or password")
