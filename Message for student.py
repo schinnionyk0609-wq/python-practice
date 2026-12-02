@@ -1,4 +1,4 @@
-#Taking no of subjets and total study hours based on that calculaye total hours and give the message for student
+#Taking no of subjets and total study hours based on that calculate total hours and give the message for student
 No_of_Subject=int(input("enter the NO.of Subject:"))
 Total=0
 for i in range(1,No_of_Subject+1,1):
